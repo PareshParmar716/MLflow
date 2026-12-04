@@ -1,0 +1,24 @@
+artifact_path: file:C:/Users/user/Desktop/Youtub-MLops/MLflow/mlruns/1/models/m-bb9f49ffbdaf4eabb947c009e7aac9ac/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.13.9
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - sklearn.tree._tree.Tree
+mlflow_version: 3.18.0
+model_id: m-bb9f49ffbdaf4eabb947c009e7aac9ac
+model_size_bytes: 62638
+model_uuid: m-bb9f49ffbdaf4eabb947c009e7aac9ac
+prompts: null
+run_id: 82a20a181727463dac0bee7c845bd6aa
+utc_time_created: '2026-12-04 02:56:30.872312'

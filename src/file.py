@@ -88,5 +88,4 @@ with mlflow.start_run():
 # tags
 
 mlflow.set_tags({"Author": "paresh", "project": "wine", "Wine": "classification"})
-# log the model
-# mlflow.sklearn.log_model(rf, "Rnadom-forest-model")
+
